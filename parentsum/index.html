@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ParentSum — RS Automation Labs</title>
+  <meta name="description" content="Documentation for ParentSum by RS Automation Labs: story point and time roll-up for Epics and parents in Jira Cloud.">
+  <link rel="stylesheet" href="/budgetburn-docs/styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="/budgetburn-docs/parentsum/">RS Automation <span>Labs</span></a>
+      <nav>
+        <a href="/budgetburn-docs/parentsum/" aria-current="page">ParentSum</a>
+        <a href="/budgetburn-docs/parentsum/privacy/">Privacy</a>
+        <a href="/budgetburn-docs/parentsum/terms/">Terms</a>
+        <a href="/budgetburn-docs/parentsum/support/">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>ParentSum</h1>
+    <p class="meta">Story point and time roll-up for Epics and parents in Jira Cloud · RS Automation Labs · Last updated: 30 November 2026</p>
+    <p class="lede">ParentSum shows rolled-up story points and time on every Jira issue that has children, plus a project report of top-level parents with a copyable CSV. The app is read-only and permission-aware. It runs on Atlassian Forge: no data leaves your site.</p>
+    <div class="cards">
+      <a class="card" href="/budgetburn-docs/parentsum/privacy/"><strong>Privacy policy</strong><span>How ParentSum handles information, and where it is stored.</span></a>
+      <a class="card" href="/budgetburn-docs/parentsum/terms/"><strong>Terms (EULA)</strong><span>Licence terms for installing and using ParentSum.</span></a>
+      <a class="card" href="/budgetburn-docs/parentsum/support/"><strong>Support</strong><span>How to get help by email, and what to include.</span></a>
+    </div>
+
+    <h2>What it does</h2>
+    <p>ParentSum adds a <strong>Roll-up</strong> panel to every Jira issue that has children, and a <strong>Roll-up report</strong> project page. It shows:</p>
+    <ul>
+      <li>Story points done, points left, and percent complete (by points and by issue count)</li>
+      <li>Time logged, remaining, and originally estimated, summed across every level (sub-task → story → epic)</li>
+      <li>A warning when a parent’s own estimate disagrees with its children’s total</li>
+    </ul>
+    <p>Totals only include issues the viewing user can browse. Export is a copyable CSV in the app (the Forge UI cannot download files).</p>
+
+    <h2>How points are counted</h2>
+    <p>A story’s own story-point estimate wins. Sub-task points are used only when the story has no points of its own, so nothing is counted twice. This is the “fill from below” rule.</p>
+
+    <h2>How time is counted</h2>
+    <p>Logged time, remaining time, and original estimates are summed at every level. Time is counted once per issue.</p>
+
+    <h2>Setup</h2>
+    <p>There is no configuration screen. ParentSum finds your story-points field automatically (the Jira Software story-point field, or a legacy “Story Points” number field). If no such field exists on the site, the panel explains that and still shows time totals when time tracking is present.</p>
+    <p>Open any parent issue (for example an Epic) and look for <strong>Roll-up</strong> in the issue context panel. Open a project and choose <strong>Roll-up report</strong> to see all top-level parents (epics, or tasks with sub-tasks) and to copy a CSV. Done parents are hidden on the report by default.</p>
+
+    <h2>Permissions and scopes</h2>
+    <ul>
+      <li><code>read:jira-work</code> — search children with <code>parent in (…)</code>, read summary, status, issue type, parent, time-tracking, and story-point fields, and list fields to detect story points. Calls run as the viewing user.</li>
+      <li><code>storage:app</code> — cache detected story-point field ids for six hours.</li>
+    </ul>
+    <p>The app does not write issues, does not read people (<code>read:jira-user</code> is not requested), and has no egress.</p>
+
+    <h2>Licence</h2>
+    <p>ParentSum is Paid via Atlassian. Sites with 1–10 Jira users are free. Above that, pricing is on the Marketplace listing (about $5 per user per year at the mid tiers, with volume decline on larger bands). Cloud listings include Atlassian’s standard trial (commonly 30 days).</p>
+
+    <h2>Support</h2>
+    <p>Email <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a>. Email-only, async, Monday to Friday, Asia/Calcutta (IST, UTC+5:30). We aim to reply within two business days. See the <a href="/budgetburn-docs/parentsum/support/">support page</a> for what to include.</p>
+    <p>Other apps: <a href="/budgetburn-docs/">BudgetBurn documentation</a>.</p>
+    <p>Contact: <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a></p>
+
+    <footer>
+      <p>© 2026 RS Automation Labs. ParentSum for Jira Cloud. Contact: <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a></p>
+    </footer>
+  </main>
+</body>
+</html>

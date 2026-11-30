@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — ParentSum — RS Automation Labs</title>
+  <meta name="description" content="Privacy policy for ParentSum by RS Automation Labs. The app stores only story-point field ids in Atlassian Forge storage, with no external egress.">
+  <link rel="stylesheet" href="/budgetburn-docs/styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="/budgetburn-docs/parentsum/">RS Automation <span>Labs</span></a>
+      <nav>
+        <a href="/budgetburn-docs/parentsum/">ParentSum</a>
+        <a href="/budgetburn-docs/parentsum/privacy/" aria-current="page">Privacy</a>
+        <a href="/budgetburn-docs/parentsum/terms/">Terms</a>
+        <a href="/budgetburn-docs/parentsum/support/">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Privacy Policy — ParentSum</h1>
+    <p class="meta">Brand: RS Automation Labs · Product: ParentSum (a Jira Cloud app) · Contact: <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a> · Last updated: 30 November 2026</p>
+    <p>This policy describes how RS Automation Labs (“we”, “us”) handles information when you install or use ParentSum on a Jira Cloud site. It is not legal advice.</p>
+
+    <h2>Who we are</h2>
+    <p>RS Automation Labs provides ParentSum, a story-point and time roll-up app that runs on the Atlassian Forge platform. We do not operate a separate application server for ParentSum. App logic and any stored data stay in Atlassian’s Forge environment for your site.</p>
+
+    <h2>What the app does</h2>
+    <p>ParentSum shows rolled-up story points and time totals on Jira issues that have children (for example Epics and parents with sub-tasks), and a project report of top-level parents with a copyable CSV.</p>
+
+    <h2>Data we process</h2>
+    <p>ParentSum may process, at view time and only for issues the viewing user can already browse:</p>
+    <ul>
+      <li>Issue keys, summaries, statuses, issue types, and parent links</li>
+      <li>Story-point field values, and the ids of detected story-point fields</li>
+      <li>Time-tracking fields (original estimate, remaining, and time spent / logged)</li>
+      <li>Derived totals (points done and left, percentages, and time sums) and the optional CSV the user copies in the app</li>
+    </ul>
+    <p>The app stores only the detected story-point field ids in Forge Key-Value Store (cached for about six hours). It does not store issue data, comments, attachments, or worklog bodies.</p>
+    <p>ParentSum requests these Atlassian scopes: <code>read:jira-work</code> and <code>storage:app</code>. It does not request <code>read:jira-user</code>. It does not collect Atlassian passwords or Personal Access Tokens. It does not send app data to any host outside Atlassian.</p>
+
+    <h2>Where data is stored</h2>
+    <p>Story-point field ids are stored in Forge Key-Value Store for the installing site only. There is no external egress. Data residency follows the hosting Atlassian provides for Forge storage on that site. Issue data is read transiently to render the panel or report and is not persisted by the app.</p>
+
+    <h2>Why we process data</h2>
+    <p>We process this data only to provide ParentSum’s features to the installing organisation: to detect the story-points field, compute roll-up totals, display them, and build a CSV the user chooses to copy. We do not sell personal data, and we do not use it for advertising.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Field-id cache entries are kept only while ParentSum is installed and are refreshed or replaced as they expire. If the app is uninstalled, app storage held for that installation is removed as part of Atlassian’s Forge uninstall behaviour. Site administrators control Jira issues in Jira itself. To ask us about a data request, email <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a> from an address associated with the site and describe the request.</p>
+
+    <h2>Logging</h2>
+    <p>Resolvers do not log issue content on success. Forge platform error logs may include an issue key or a short, trimmed error string. Logs stay on the Atlassian Forge platform.</p>
+
+    <h2>Sharing</h2>
+    <p>We do not share End-User Data with third parties. Atlassian hosts the app under the Forge platform terms. Paid-via-Atlassian billing is handled by Atlassian, not by us directly.</p>
+
+    <h2>Security</h2>
+    <p>Access is limited to the installing Jira site’s users according to Jira permissions. The app reads as the viewing user, so totals only include issues that person can already browse. Transport and storage use Atlassian’s Forge platform controls. We do not maintain a separate production database for this app.</p>
+
+    <h2>Children</h2>
+    <p>ParentSum is a workplace tool for Jira Cloud. It is not directed at children.</p>
+
+    <h2>International transfers</h2>
+    <p>Because the app runs on Atlassian Forge, any international transfer is that of Atlassian’s cloud hosting and data-residency features for the site.</p>
+
+    <h2>Your rights and contact</h2>
+    <p>Depending on your location (including the GDPR where it applies), you may have rights to access, correct, or delete personal data, or to object to or restrict processing, or to lodge a complaint with a supervisory authority. Because ParentSum stores almost no personal data itself, most requests are fulfilled in Jira by your site administrator. Email <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a>. We aim to reply within two business days, Monday to Friday, Asia/Calcutta (IST, UTC+5:30). If we act as a processor for the installing organisation, we will assist that organisation with requests we are able to honour.</p>
+
+    <h2>Controller / processor</h2>
+    <p>RS Automation Labs is not the controller of your Jira site data. We act as a processor (and, under CCPA, a service provider) only as needed to provide the app: we read issue fields transiently at view time and store only story-point field identifiers.</p>
+
+    <h2>Changes</h2>
+    <p>We may update this policy. The date at the top will change, and the current version will be the one linked from the Marketplace listing.</p>
+
+    <h2>Contact</h2>
+    <p>RS Automation Labs<br>Email: <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a></p>
+
+    <footer>
+      <p>© 2026 RS Automation Labs. ParentSum for Jira Cloud. Contact: <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a></p>
+    </footer>
+  </main>
+</body>
+</html>
