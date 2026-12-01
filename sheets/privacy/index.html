@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy: BudgetBurn for Sheets | RS Automation Labs</title>
+  <meta name="description" content="Privacy policy for BudgetBurn for Sheets. No server, runs in Apps Script, token stored only for you.">
+  <link rel="stylesheet" href="/budgetburn-docs/styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="/budgetburn-docs/">RS Automation <span>Labs</span></a>
+      <nav>
+        <a href="/budgetburn-docs/sheets/">BudgetBurn for Sheets</a>
+        <a href="/budgetburn-docs/sheets/privacy/" aria-current="page">Privacy</a>
+        <a href="/budgetburn-docs/sheets/terms/">Terms</a>
+        <a href="/budgetburn-docs/support/">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Privacy Policy: BudgetBurn for Sheets</h1>
+    <p class="meta">Brand: RS Automation Labs · Product: BudgetBurn for Sheets (a Google Sheets™ add-on for Jira Cloud) · Contact: <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a> · Last updated: DRAFT 1 December 2026</p>
+    <p>This policy explains how RS Automation Labs (“we”, “us”) handles information when you use BudgetBurn for Sheets (“the add-on”). It is not legal advice.</p>
+
+    <h2>Summary</h2>
+    <ul>
+      <li><strong>We run no server that receives your data.</strong> The add-on runs inside Google Apps Script in your own Google account and talks directly to your Jira Cloud site.</li>
+      <li><strong>Your Jira data goes only into your spreadsheet.</strong> We never receive, store or see it.</li>
+      <li><strong>Your Jira API token</strong> is stored in Apps Script User Properties, which only your Google account can read. It is never written into the spreadsheet, never logged, and sent only to your <code>*.atlassian.net</code> site.</li>
+      <li><strong>The add-on only reads from Jira.</strong> It never creates, edits or deletes anything in Jira.</li>
+    </ul>
+
+    <h2>Google user data we access, and why</h2>
+    <table>
+      <tr><th>Permission</th><th>Why</th></tr>
+      <tr><td>See, edit, create and delete your Google Sheets spreadsheets (<code>spreadsheets</code>)</td><td>To write the budget report tabs and read your rate table, and so a scheduled refresh can reopen the spreadsheet you set it up in (scheduled runs have no open document). The add-on only opens spreadsheets where you set up a schedule, using IDs it saved at that time. It never lists, searches or reads your other spreadsheets.</td></tr>
+      <tr><td>Display content in Google Sheets (<code>script.container.ui</code>)</td><td>To show the sidebar.</td></tr>
+      <tr><td>Connect to external services (<code>script.external_request</code>)</td><td>To read worklogs from your Jira Cloud site and to check a Pro licence key with Lemon Squeezy.</td></tr>
+      <tr><td>Run when you are not present (<code>script.scriptapp</code>)</td><td>To run the scheduled refresh you turn on (Pro).</td></tr>
+      <tr><td>Send email as you (<code>script.send_mail</code>)</td><td>To send failure and budget alerts to your own address only (Pro). The add-on never emails anyone else.</td></tr>
+      <tr><td>See your email address (<code>userinfo.email</code>)</td><td>To know where to send your own alerts.</td></tr>
+    </table>
+    <p>The add-on does not read your Gmail, Drive files, contacts or calendar. Our use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. We do not sell this data, use it for advertising, or let people read it.</p>
+
+    <h2>Data sent to third parties</h2>
+    <ul>
+      <li><strong>Atlassian (your Jira Cloud site):</strong> authenticated read requests made with your own API token. They can only see what your Jira account can already see.</li>
+      <li><strong>Lemon Squeezy (Pro only):</strong> if you enter a licence key, the add-on sends only that key and a random instance ID to Lemon Squeezy’s licence API to activate it, and re-checks it at most once every 7 days. No Jira or spreadsheet data is sent. Purchases are processed by Lemon Squeezy as merchant of record under <a href="https://www.lemonsqueezy.com/privacy">its privacy policy</a>; we receive the order details it gives sellers (such as name, email and country).</li>
+    </ul>
+
+    <h2>Data in your spreadsheet</h2>
+    <p>Report tabs (BB_Summary, BB_ByPerson, BB_ByMonth, BB_TopIssues, BB_Worklogs, BB_RunLog) and the hidden working tabs (BB_State, BB_Staging) live in your spreadsheet under your Google account. <strong>Anyone you share the spreadsheet with can see them, including cost per person.</strong> Person rows show Jira display names, not Atlassian account IDs.</p>
+
+    <h2>Retention and deletion</h2>
+    <ul>
+      <li>Choose <em>Disconnect</em> in the sidebar to delete your stored Jira token and remove the schedule straight away. You can also revoke the token at <a href="https://id.atlassian.com/manage-profile/security/api-tokens">id.atlassian.com</a>.</li>
+      <li>Delete the BB_ tabs to remove the report data. Uninstalling the add-on stops all access.</li>
+      <li>To remove the add-on’s access to your Google account, go to <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    </ul>
+
+    <h2>Security</h2>
+    <p>All requests use HTTPS. The add-on only connects to <code>https://*.atlassian.net</code> and <code>https://api.lemonsqueezy.com</code>. Cells written to the sheet are protected against formula injection.</p>
+
+    <h2>Children</h2>
+    <p>The add-on is a business tool and is not directed to children.</p>
+
+    <h2>Changes and contact</h2>
+    <p>We will post changes on this page and update the date above. Questions: <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a>.</p>
+  </main>
+  <footer><div class="wrap">RS Automation Labs · <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a> · Google Sheets™ is a trademark of Google LLC. Jira is a trademark of Atlassian. Not affiliated with either.</div></footer>
+</body>
+</html>

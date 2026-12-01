@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BudgetBurn for Sheets | RS Automation Labs</title>
+  <meta name="description" content="Jira Cloud budget vs actual in Google Sheets: dated rates, run-out date, alerts.">
+  <link rel="stylesheet" href="/budgetburn-docs/styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="/budgetburn-docs/">RS Automation <span>Labs</span></a>
+      <nav>
+        <a href="/budgetburn-docs/sheets/" aria-current="page">BudgetBurn for Sheets</a>
+        <a href="/budgetburn-docs/sheets/privacy/">Privacy</a>
+        <a href="/budgetburn-docs/sheets/terms/">Terms</a>
+        <a href="/budgetburn-docs/support/">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>BudgetBurn for Sheets</h1>
+    <p class="meta">A Google Sheets™ add-on for Jira Cloud by RS Automation Labs · DRAFT, not yet published</p>
+    <p>Jira worklogs × dated hourly rates → budget, spent, remaining and a run-out date, right in your spreadsheet. Scheduled refresh, and an email when a budget hits your warning level, 100%, or a run fails.</p>
+    <h2>Counts every hour</h2>
+    <p>Since August 2026, Jira search only covers the newest 1,000 worklogs on each work item, so reports built on <code>worklogDate</code> can quietly miss time. BudgetBurn reads each work item’s worklogs directly and shows a run log of what it counted.</p>
+    <h2>Pricing</h2>
+    <table>
+      <tr><th></th><th>Free</th><th>Pro: US$9/month or US$79/year</th></tr>
+      <tr><td>Budgets per spreadsheet</td><td>1</td><td>20</td></tr>
+      <tr><td>Dated per-person rates</td><td>3</td><td>Unlimited</td></tr>
+      <tr><td>Refresh</td><td>Manual</td><td>Daily, weekly, or hourly for up to 3 budgets</td></tr>
+      <tr><td>Email alerts</td><td>-</td><td>Failure, warning level, 100%, early run-out</td></tr>
+      <tr><td>Worklog audit tab</td><td>-</td><td>✓</td></tr>
+    </table>
+    <p>14-day Pro trial, no card needed. <!-- BUY LINK: add the Lemon Squeezy checkout URL after the store exists --></p>
+    <h2>Setup</h2>
+    <ol>
+      <li>Install the add-on, then open Extensions → BudgetBurn for Sheets → Open.</li>
+      <li>Create an Atlassian API token at id.atlassian.com → Security → API tokens, and paste your site, email and token.</li>
+      <li>Add a budget (project key, amount, period, default rate). Put per-person rates in the BB_Rates tab.</li>
+      <li>Click Refresh now. Pro users can turn on a schedule.</li>
+    </ol>
+    <p><a href="/budgetburn-docs/sheets/privacy/">Privacy</a> · <a href="/budgetburn-docs/sheets/terms/">Terms</a> · Support: <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a></p>
+  </main>
+  <footer><div class="wrap">RS Automation Labs · <a href="mailto:rsautomationlabs@gmail.com">rsautomationlabs@gmail.com</a> · Google Sheets™ is a trademark of Google LLC. Jira is a trademark of Atlassian. Not affiliated with either.</div></footer>
+</body>
+</html>
